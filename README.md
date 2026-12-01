@@ -4,9 +4,11 @@
 |
 [![]()]()[**Homepage**](https://gyguo.github.io/)
 |
-[![]()](https://scholar.google.com/citations?user=F-mtieAAAAAJ&hl=zh-CN)[**Google Scholar**](https://scholar.google.com/citations?user=F-mtieAAAAAJ&hl=zh-CN)
-|
 [![]()]()[**LinkedIn**](https://linkedin.com/in/guangyu-guo-b73400278/)
+<!--
+[![]()](https://scholar.google.com/citations?user=F-mtieAAAAAJ&hl=zh-CN)[**Google Scholar**](https://scholar.google.com/citations?user=F-mtieAAAAAJ&hl=zh-CN)
+-->
+
 
 
 - **Current**: **Algorithm expert of DAMO Academy, Alibaba Group; Postdoc of Zhejiang University**
